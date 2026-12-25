@@ -9,6 +9,7 @@ repo_name = "Rouzax/Rename-Domoticz-From-ZwaveJSON"
 edit_uri = "edit/main/docs/"
 
 extra_css = ["stylesheets/extra.css"]
+extra_javascript = ["javascripts/analytics.js"]
 
 nav = [
   { "Home" = "index.md" },
